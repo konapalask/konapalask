@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./assets/profile-header.svg" alt="Konapala Sai Kiran — full-stack developer and technology entrepreneur" width="100%" />
 </p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=25&amp;duration=2800&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=65&amp;lines=Konapala+Sai+Kiran;Full+Stack+Developer;Technology+Entrepreneur;Mobile+App+Developer;AI+%2F+ML+%26+IoT+Explorer" alt="Animated name and developer roles"/></p>
 
 <p align="center">
   <a href="https://www.stackvil.com/"><img src="https://img.shields.io/badge/Stackvil%20Technologies-Website-162939?style=for-the-badge&logo=googlechrome&logoColor=6de8c9" alt="Stackvil website" /></a>
@@ -18,6 +19,14 @@ I am an electronics and communication engineering graduate and technology entrep
 
 <sub>Public GitHub data only. The dashboard is refreshed daily by <a href="https://github.com/konapalask/konapalask/actions">GitHub Actions</a>. Contribution totals are reported by GitHub; coding-hour data represents recent public push events, not all commits.</sub>
 
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/konapalask/konapalask/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/konapalask/konapalask/output/snake.svg"/>
+  <img alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/konapalask/konapalask/output/snake.svg"/>
+</picture>
+
 ## Technology toolkit
 
 <p align="center">
@@ -33,14 +42,14 @@ I am an electronics and communication engineering graduate and technology entrep
 
 ## Featured public projects
 
-| Project | What it explores |
-| :--- | :--- |
-| [E3Di LED](https://github.com/konapalask/ethree_led) | Digital signage and connected LED systems |
-| [E3Di backend](https://github.com/konapalask/ethree_backend_server) | Backend infrastructure for connected products |
-| [Ghar Sansar](https://github.com/konapalask/gharsansar_ecommerce) | Interior design and e-commerce |
-| [Sai Balaji Silverworks](https://github.com/konapalask/saibalaji_silverworks) | Jewellery retail and wholesale digital experience |
-| [Smart Plate OCR](https://github.com/konapalask/smart-plate-ocr) | Computer vision and optical character recognition |
-| [NLP projects](https://github.com/konapalask/NLP_Projects) | Natural language processing experiments |
+<p align="center">
+<a href="https://github.com/konapalask/ethree_led"><img width="48%" src="./assets/project-0.svg" alt="E3Di LED — Digital signage & IoT"/></a>
+<a href="https://github.com/konapalask/ethree_backend_server"><img width="48%" src="./assets/project-1.svg" alt="E3Di Backend — Connected infrastructure"/></a>
+<a href="https://github.com/konapalask/gharsansar_ecommerce"><img width="48%" src="./assets/project-2.svg" alt="Ghar Sansar — Interior design commerce"/></a>
+<a href="https://github.com/konapalask/saibalaji_silverworks"><img width="48%" src="./assets/project-3.svg" alt="Sai Balaji Silverworks — Jewellery commerce"/></a>
+<a href="https://github.com/konapalask/smart-plate-ocr"><img width="48%" src="./assets/project-4.svg" alt="Smart Plate OCR — Computer vision"/></a>
+<a href="https://github.com/konapalask/NLP_Projects"><img width="48%" src="./assets/project-5.svg" alt="NLP Projects — Language intelligence"/></a>
+</p>
 
 <p align="center"><a href="https://github.com/konapalask?tab=repositories"><strong>Explore all public repositories</strong></a></p>
 
