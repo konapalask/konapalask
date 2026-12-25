@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./assets/profile-header.svg" alt="Konapala Sai Kiran — full-stack developer and technology entrepreneur" width="100%" />
 </p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=25&amp;duration=2800&amp;pause=900&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=65&amp;lines=Konapala+Sai+Kiran;Full+Stack+Developer;Technology+Entrepreneur;Mobile+App+Developer;AI+%2F+ML+%26+IoT+Explorer" alt="Animated name and developer roles"/></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Lucida+Console&amp;weight=600&amp;size=25&amp;duration=2800&amp;pause=900&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=65&amp;lines=Konapala+Sai+Kiran;Full+Stack+Developer;Technology+Entrepreneur;Mobile+App+Developer;AI+%2F+ML+%26+IoT+Explorer" alt="Animated name and developer roles"/></p>
 
 <p align="center">
   <a href="https://www.stackvil.com/"><img src="https://img.shields.io/badge/Stackvil%20Technologies-Website-241442?style=for-the-badge&logo=googlechrome&logoColor=39ff88" alt="Stackvil website" /></a>
