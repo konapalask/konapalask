@@ -11,7 +11,7 @@
 
 I am an electronics and communication engineering graduate and technology entrepreneur at **Stackvil Technologies**. I build digital products across full-stack web development, mobile applications, AI/ML and IoT — from prototypes to production.
 
-## ⌘ Developer analytics
+## *GitHub Insights*
 
 <p align="center">
   <img src="./assets/developer-metrics.svg" alt="Public GitHub metrics including repositories, contributions, languages and coding activity" width="100%" />
@@ -40,7 +40,7 @@ I am an electronics and communication engineering graduate and technology entrep
 | AI / ML | Python, NLP, computer vision and deep learning |
 | Connected systems | ESP32, IoT, LED signage and automation |
 
-## ◈ Featured public projects
+## *Selected Projects*
 
 <p align="center">
 <a href="https://github.com/konapalask/ethree_led"><img width="48%" src="./assets/project-0.svg" alt="E3Di LED — Digital signage & IoT"/></a>
