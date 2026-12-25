@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Public repository snapshot: 49 public repositories">
+<rect x="1" y="1" width="898" height="238" rx="16" fill="#0b1520" stroke="#2b4254"/>
+<g font-family="Segoe UI,system-ui,sans-serif">
+<text x="26" y="36" font-size="14" fill="#6de8c9" font-weight="700">GITHUB / DEVELOPER ANALYTICS</text>
+<text x="874" y="36" font-size="12" fill="#91a9ba" text-anchor="end">Initial public profile snapshot</text>
+<rect x="25" y="54" width="240" height="150" rx="12" fill="#111f2a" stroke="#26394a"/>
+<text x="44" y="83" fill="#a9bbcb" font-size="14">PUBLIC REPOSITORIES</text>
+<text x="44" y="145" fill="#ecf7ff" font-size="56" font-weight="700">49</text>
+<text x="44" y="180" fill="#6de8c9" font-size="13">Verified from GitHub</text>
+<rect x="280" y="54" width="595" height="150" rx="12" fill="#111f2a" stroke="#26394a"/>
+<text x="300" y="87" fill="#ecf7ff" font-size="20" font-weight="700">Developer metrics</text>
+<text x="300" y="119" fill="#a9bbcb" font-size="15">Contribution calendar · Languages · Stars · Forks</text>
+<text x="300" y="145" fill="#a9bbcb" font-size="15">Recent public coding activity by hour (IST)</text>
+<text x="300" y="177" fill="#6de8c9" font-size="13">Waiting for the first automated data refresh.</text>
+</g></svg>
