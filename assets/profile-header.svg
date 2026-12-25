@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Konapala Sai Kiran, full-stack developer and technology entrepreneur">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1723"/><stop offset="1" stop-color="#101e2b"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#50e3c2"/><stop offset="1" stop-color="#70a5ff"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#91adcc" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#bg)" stroke="#263c50"/>
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#grid)"/>
+  <path d="M650 220V125h52V95h45V66h55V40h98" fill="none" stroke="#50e3c2" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M710 220V185h50v-40h52v-32h88" fill="none" stroke="#70a5ff" stroke-opacity=".22" stroke-width="2"/>
+  <g font-family="Segoe UI,system-ui,sans-serif">
+    <rect x="35" y="29" width="9" height="9" rx="2" fill="#50e3c2"/>
+    <text x="53" y="38" fill="#a5c5d4" font-size="15" letter-spacing="1.6">DEVELOPER PROFILE / INDIA</text>
+    <text x="35" y="96" fill="#f4f8fc" font-size="40" font-weight="700">Konapala Sai Kiran</text>
+    <text x="36" y="129" fill="#80dcd5" font-size="21" font-weight="500">Full-stack developer · Technology entrepreneur</text>
+    <text x="36" y="164" fill="#a5b8c9" font-size="16">Building web, mobile, AI and connected systems.</text>
+    <text x="36" y="192" fill="#a5b8c9" font-size="15">STACKVIL TECHNOLOGIES  /  VIJAYAWADA</text>
+  </g>
+  <rect x="35" y="208" width="830" height="3" rx="1.5" fill="url(#accent)" opacity=".8"/>
+</svg>
